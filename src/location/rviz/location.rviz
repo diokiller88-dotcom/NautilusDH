@@ -1,0 +1,72 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Tool Properties
+    Name: Tool Properties
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Alpha: 0.5
+      Cell Size: 1
+      Class: rviz_default_plugins/Grid
+      Color: 160; 160; 164
+      Enabled: true
+      Name: Grid
+      Plane: XY
+      Reference Frame: <Fixed Frame>
+    - Alpha: 0.35
+      Class: rviz_default_plugins/PointCloud2
+      Color: 140; 140; 140
+      Enabled: true
+      Name: Prior Map
+      Queue Size: 1
+      Size (Pixels): 2
+      Style: Points
+      Topic:
+        Value: /location/prior_map
+    - Alpha: 1
+      Class: rviz_default_plugins/PointCloud2
+      Color: 255; 140; 0
+      Enabled: true
+      Name: Query at Initial
+      Queue Size: 1
+      Size (Pixels): 3
+      Style: Points
+      Topic:
+        Value: /location/query_cloud
+    - Alpha: 1
+      Class: rviz_default_plugins/PointCloud2
+      Color: 0; 255; 0
+      Enabled: true
+      Name: Aligned Cloud
+      Queue Size: 1
+      Size (Pixels): 3
+      Style: Points
+      Topic:
+        Value: /location/aligned_cloud
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Marker Topic:
+        Value: /location/markers
+      Name: Location Poses
+      Queue Size: 10
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: map
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/SetInitialPose
+      Topic:
+        Value: /initialpose
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Value: true
+Window Geometry:
+  Height: 900
+  Width: 1400

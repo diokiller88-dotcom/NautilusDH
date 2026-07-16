@@ -1,0 +1,12 @@
+planner_node:
+  ros__parameters:
+    map_file: "map.pgm"
+    resolution: 0.05
+    origin_x: 0.0
+    origin_y: 0.0
+    origin_yaw: 0.0
+    frame_id: "map"
+    map_topic: "map"
+    path_topic: "planner/path"
+    initial_pose_topic: "/initialpose"
+    goal_topic: "/goal_pose"

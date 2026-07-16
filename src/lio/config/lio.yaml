@@ -1,0 +1,10 @@
+lio_node:
+  ros__parameters:
+    input_lidar_topic: "livox/lidar"
+    input_imu_topic: "livox/imu"
+    output_odometry_topic: "aft_mapped_to_init"
+    output_cloud_topic: "cloud_registered"
+    odom_frame_id: "camera_init"
+    base_frame_id: "aft_mapped"
+    max_imu_buffer_size: 4000
+    max_lidar_buffer_size: 10

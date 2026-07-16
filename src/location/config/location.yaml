@@ -1,0 +1,27 @@
+location_node:
+  ros__parameters:
+    mode: "offline"
+    pcd_file: "1.pcd"
+    frame_id: "map"
+    sensor_frame_id: "livox_frame"
+    livox_topic: "livox/lidar"
+    initial_pose_topic: "/initialpose"
+
+    # Online default guess. RViz /initialpose can replace it at runtime.
+    initial_x: 0.0
+    initial_y: 0.0
+    initial_z: 0.0
+    initial_yaw: 0.0
+
+    # Offline map-frame offset added to the RViz-selected reference pose.
+    manual_offset_x: 0.5
+    manual_offset_y: -0.8
+    manual_offset_yaw: 0.0
+
+    sampling:
+      max_distance: 10.0
+      min_z: 0.2
+      max_z: 2.5
+      thickness: 0.2
+      yaw_bins: 720
+      z_bins: 50
